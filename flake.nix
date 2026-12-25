@@ -24,6 +24,7 @@
             git
             python3
             nodejs
+            openbao
           ];
         };
       });
